@@ -20,8 +20,8 @@ Current Coursework: Signals & Systems; Circuits & Electronics Lab I; Analog Elec
 ## **TECHNICAL SKILLS**
 **Lab & prototyping:** Oscilloscope, soldering, circuit debugging, 3D printing, laser-cut fabrication  
 **Robotics & embedded systems:** PIC24, ESP32, ultrasonic sensors, PWM motor control  
-**Data & programming:** Python, MATLAB, C++  
-**Design tools:** Fusion 360, Onshape  
+**Data & programming:** Python, MATLAB, C++, Verilog  
+**Design tools:** Fusion 360, Onshape, LTSpice  
 
 ## **PROJECT EXPERIENCE**
 **Research Assistant; Reinforcement Learning for Quadcopters** | Prof. Nicola Elia | May 2026-Present
@@ -34,6 +34,11 @@ Current Coursework: Signals & Systems; Circuits & Electronics Lab I; Analog Elec
 - Developed PIC24 firmware for a maze-solving robot using three ultrasonic sensors for navigation.
 - Implemented PWM control of two brushed DC motors for speed-controlled movement.
 - Diagnosed hardware issues using an oscilloscope and tested sensor and motor behavior in the lab.
+
+**Dot-Matrix Printer** | 2026
+- Used buck converter to drive motors and ESP32 control board from one 12 V power supply
+- Used Autodesk Fusion for both CAD and CAM to design and fabricate feed mechanism
+- Controlled 3 motors simultaneously with MicroPython and a bluetooth-based user interface
 
 **Mesh Network** | 2024
 - Developed and implemented a network of three ESP32 nodes using ESP-NOW protocol.
